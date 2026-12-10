@@ -26,13 +26,13 @@ const mono = JetBrains_Mono({
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://portofolio-putra.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://putraari.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${site.name} — ${site.role}`,
-    template: `%s · ${site.name}`,
+    default: `${site.brand} · ${site.role}`,
+    template: `%s · ${site.brand}`,
   },
   description: site.intro,
   keywords: [
@@ -42,6 +42,7 @@ export const metadata: Metadata = {
     "fastapi",
     "react",
     "python",
+    "Putra Ari",
     site.name,
   ],
   authors: [{ name: site.name, url: site.links.github }],
@@ -50,14 +51,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "id_ID",
     url: siteUrl,
-    siteName: site.name,
-    title: `${site.name} — ${site.role}`,
+    siteName: site.brand,
+    title: `${site.brand} · ${site.role}`,
     description: site.intro,
     images: [{ url: "/og/default.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — ${site.role}`,
+    title: `${site.brand} · ${site.role}`,
     description: site.intro,
     images: ["/og/default.png"],
   },

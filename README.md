@@ -1,6 +1,6 @@
-# Portofolio — Putra
+# Portofolio Putra Ari Satria
 
-**Live:** https://portofolio-two-beige-77.vercel.app
+**Live:** https://putraari.vercel.app
 
 Situs portofolio statis yang dibangun dengan Next.js 16 (App Router), TypeScript,
 dan Tailwind CSS v4. Semua konten berada di folder `content/`, sehingga menambah
@@ -83,7 +83,7 @@ Edit `content/projects.ts`. Satu entri minimal:
   categories: ["Web App"],           // dipakai untuk filter
   status: ["repo"],                  // live | repo | lokal | arsip
   role: "Peran kamu",
-  summary: "Ringkasan untuk kartu (1–2 baris).",
+  summary: "Ringkasan untuk kartu (1, 2 baris).",
   problem: "Masalah yang diselesaikan.",
   approach: ["Langkah 1", "Langkah 2"],
   features: ["Fitur 1", "Fitur 2"],
@@ -141,8 +141,8 @@ media: [
 
 ## Mengisi CV
 
-- `content/site.ts` — nama, email, lokasi, tautan sosial.
-- `content/cv.ts` — `education`, `experience`, `certifications`. Bagian yang
+- `content/site.ts`, nama, email, lokasi, tautan sosial.
+- `content/cv.ts`, `education`, `experience`, `certifications`. Bagian yang
   array-nya kosong otomatis disembunyikan.
 - Tombol **Unduh PDF** memakai dialog cetak browser (Save as PDF), jadi tidak
   perlu file PDF terpisah.

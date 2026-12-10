@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-/** Sorotan mengikuti kursor — hanya di perangkat dengan hover. */
+/** Sorotan mengikuti kursor, hanya di perangkat dengan hover. */
 export function Spotlight() {
   useEffect(() => {
     if (!window.matchMedia("(hover: hover)").matches) return;

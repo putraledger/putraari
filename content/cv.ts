@@ -18,39 +18,31 @@ export type Experience = {
 };
 
 export const profile =
-  "Mahasiswa Informatika semester 5 dengan IPK 3.79/4.00 (semester 1–4). Berpengalaman membangun aplikasi web dari skema database hingga antarmuka — termasuk sistem akademik yang berjalan di produksi — serta memproduksi konten edukasi secara mandiri. Mencari kesempatan magang untuk berkembang di tim engineering atau produk.";
+  "Mahasiswa Informatika semester 5 dengan IPK 3.79/4.00 (semester 1-4). Berpengalaman membangun aplikasi web dari skema database hingga antarmuka, termasuk sistem akademik yang berjalan di produksi, serta memproduksi konten edukasi secara mandiri. Mencari kesempatan magang untuk berkembang di tim engineering atau produk.";
 
 export const education: Education[] = [
   {
-    period: "2024 — sekarang",
+    period: "2024 - sekarang",
     title: "S1 Informatika, Konsentrasi Multimedia",
     institution: "Universitas Perwira Purbalingga",
-    detail: "Semester 5 · IPK 3.79/4.00 (semester 1–4)",
+    detail: "Semester 5 · IPK 3.79/4.00 (semester 1-4)",
   },
   {
     period: "Lulus 2023",
     title: "SMK Negeri 1 Kaligondang",
-    institution: "Purbalingga",
+    institution: "Teknik Kendaraan Ringan Otomotif (TKRO) · Purbalingga",
   },
 ];
 
 export const experience: Experience[] = [
   {
-    period: "2026 — sekarang",
+    period: "2026 - sekarang",
     title: "Kreator Konten",
     org: "Kazaelverse · YouTube",
     points: [
       "Mengelola channel edukasi sains dengan 20 video dan 52 subscriber.",
       "Menangani seluruh alur produksi: riset topik, penulisan naskah, narasi, penyuntingan, dan desain thumbnail.",
       "Menyusun materi tentang kosmos dan skala realitas, neurosains dan persepsi, serta mekanisme sains di balik fenomena sehari-hari.",
-    ],
-  },
-  {
-    period: "Aktif",
-    title: "Anggota",
-    org: "UNPERBA ESPORT · Organisasi kampus",
-    points: [
-      "Terlibat dalam organisasi esports kampus dan kegiatan komunitas mahasiswa.",
     ],
   },
 ];

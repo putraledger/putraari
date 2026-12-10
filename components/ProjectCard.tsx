@@ -80,14 +80,20 @@ export function ProjectCard({ project, index, className }: Props) {
           prefetch={false}
           href={`/projects/${project.slug}/`}
           className="flex h-full flex-col"
-          aria-label={`${project.title} — lihat studi kasus`}
+          aria-label={`${project.title} · lihat studi kasus`}
         >
         <Cover project={project} index={index} />
 
         <div className="flex flex-1 flex-col p-5 sm:p-6">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-            <span className="mono text-[9.5px] text-ink/70">{project.year}</span>
-            <span className="h-2.5 w-px bg-line" />
+            {project.year ? (
+              <>
+                <span className="mono text-[9.5px] text-ink/70">
+                  {project.year}
+                </span>
+                <span className="h-2.5 w-px bg-line" />
+              </>
+            ) : null}
             {project.status.map((kind) => (
               <StatusTag key={kind} kind={kind} />
             ))}

@@ -41,7 +41,7 @@ export function Footer() {
             CV
           </Link>
           <span className="text-muted">
-            © {new Date().getFullYear()} — dibuat sendiri
+            © {new Date().getFullYear()} · dibuat sendiri
           </span>
         </div>
       </div>

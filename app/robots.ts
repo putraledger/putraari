@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 
 const base =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://portofolio-putra.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://putraari.vercel.app";
 
 export default function robots(): MetadataRoute.Robots {
   return {

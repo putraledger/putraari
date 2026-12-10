@@ -29,7 +29,7 @@ export async function generateMetadata({
     description: project.summary,
     alternates: { canonical: `/projects/${project.slug}/` },
     openGraph: {
-      title: `${project.title} — ${site.name}`,
+      title: `${project.title} · ${site.name}`,
       description: project.summary,
       type: "article",
       images: [
@@ -43,7 +43,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${project.title} — ${site.name}`,
+      title: `${project.title} · ${site.name}`,
       description: project.summary,
       images: [`/og/${project.slug}.png`],
     },
@@ -101,8 +101,12 @@ export default async function ProjectPage({
             <div className="lg:col-span-8">
               <div className="mono flex flex-wrap items-center gap-x-4 gap-y-2">
                 <span>{project.categories.join(" / ")}</span>
-                <span className="h-2.5 w-px bg-line" />
-                <span>{project.year}</span>
+                {project.year ? (
+                  <>
+                    <span className="h-2.5 w-px bg-line" />
+                    <span>{project.year}</span>
+                  </>
+                ) : null}
                 <span className="h-2.5 w-px bg-line" />
                 {project.status.map((kind) => (
                   <StatusTag key={kind} kind={kind} />
@@ -145,10 +149,12 @@ export default async function ProjectPage({
                     {project.role}
                   </dd>
                 </div>
-                <div className="flex items-baseline justify-between gap-4 border-b border-line py-3">
-                  <dt className="mono text-[9px]">Tahun</dt>
-                  <dd className="text-[12.5px]">{project.year}</dd>
-                </div>
+                {project.year ? (
+                  <div className="flex items-baseline justify-between gap-4 border-b border-line py-3">
+                    <dt className="mono text-[9px]">Tahun</dt>
+                    <dd className="text-[12.5px]">{project.year}</dd>
+                  </div>
+                ) : null}
                 <div className="flex items-baseline justify-between gap-4 border-b border-line py-3">
                   <dt className="mono text-[9px]">Status</dt>
                   <dd className="flex gap-3">
@@ -177,7 +183,7 @@ export default async function ProjectPage({
                     <span className="frame-dot" />
                     <span className="frame-url">
                       {project.links?.live?.replace(/^https?:\/\//, "") ??
-                        `${project.slug} — lingkungan lokal`}
+                        `${project.slug} · lingkungan lokal`}
                     </span>
                   </div>
                   <div
@@ -210,7 +216,7 @@ export default async function ProjectPage({
             <div className="lg:col-span-8">
               <Reveal>
                 <section>
-                  <h2 className="mono text-accent">01 — Masalah</h2>
+                  <h2 className="mono text-accent">01 · Masalah</h2>
                   <p className="mt-4 max-w-[62ch] text-[14.5px] leading-[1.85] text-muted">
                     {project.problem}
                   </p>
@@ -219,7 +225,7 @@ export default async function ProjectPage({
 
               <Reveal>
                 <section className="mt-12 border-t border-line pt-8">
-                  <h2 className="mono text-accent">02 — Pendekatan</h2>
+                  <h2 className="mono text-accent">02 · Pendekatan</h2>
                   <ol className="mt-5 space-y-5">
                     {project.approach.map((paragraph, i) => (
                       <li
@@ -240,7 +246,7 @@ export default async function ProjectPage({
 
               <Reveal>
                 <section className="mt-12 border-t border-line pt-8">
-                  <h2 className="mono text-accent">03 — Fitur inti</h2>
+                  <h2 className="mono text-accent">03 · Fitur inti</h2>
                   <ul className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2">
                     {project.features.map((feature) => (
                       <li
@@ -257,7 +263,7 @@ export default async function ProjectPage({
 
               <Reveal>
                 <section className="mt-12 border-t border-line pt-8">
-                  <h2 className="mono text-accent">04 — Hasil</h2>
+                  <h2 className="mono text-accent">04 · Hasil</h2>
                   <ul className="mt-5 space-y-3">
                     {project.outcome.map((item) => (
                       <li

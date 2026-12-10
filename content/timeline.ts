@@ -17,19 +17,19 @@ export const milestones: Milestone[] = [
     href: "/projects/unperba-event",
   },
   {
-    period: "2026",
+    period: "PROYEK",
     title: "SmartShift Algo SA",
     body: "Membawa algoritma optimasi ke aplikasi web: Simulated Annealing dengan fungsi penalti untuk penjadwalan shift.",
     href: "/projects/smartshift",
   },
   {
-    period: "2026",
+    period: "PROYEK",
     title: "Sistem Antrian Mabar VIP",
     body: "Menyusun mesin antrian berprioritas dengan aturan yang eksplisit dan dapat diuji.",
     href: "/projects/antrian-mabar",
   },
   {
-    period: "2026",
+    period: "PROYEK",
     title: "SIMATU",
     body: "Membawa sistem akademik ke produksi dan menghubungkannya dengan bot Telegram.",
     href: "/projects/simatu",

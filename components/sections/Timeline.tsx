@@ -11,7 +11,7 @@ export function Timeline() {
           index="04"
           eyebrow="Jejak"
           title="Yang sudah dikerjakan, berurutan."
-          description="Rekam jejak project. Pengalaman kerja dan pendidikan menyusul setelah CV final."
+          description="Rekam jejak project dan konten, diurutkan dari yang terbaru."
         />
 
         <ol className="border-t border-line">

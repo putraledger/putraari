@@ -3,7 +3,8 @@
  */
 export const site = {
   name: "Putra Ari Satria",
-  displayName: "Putra",
+  brand: "Putra Ari",
+  displayName: "Putra Ari",
   initials: "PA",
   role: "Full-stack Developer",
   roleSecondary: "Content Creator",
@@ -12,9 +13,9 @@ export const site = {
   email: "putraledger@gmail.com",
   phone: "085975219206",
   available: "Terbuka untuk magang dan kolaborasi",
-  headline: "Saya membangun perangkat lunak yang selesai — bukan sekadar demo.",
+  headline: "Saya membangun perangkat lunak yang selesai, bukan sekadar demo.",
   intro:
-    "Mahasiswa Informatika semester 5 dengan IPK 3.79. Membangun aplikasi web dari skema database sampai antarmuka — termasuk sistem akademik yang berjalan di produksi — dan mengelola channel edukasi sains sendiri.",
+    "Mahasiswa Informatika semester 5 dengan IPK 3.79. Membangun aplikasi web dari skema database sampai antarmuka, termasuk sistem akademik yang berjalan di produksi, dan mengelola channel edukasi sains sendiri.",
   links: {
     github: "https://github.com/putraledger",
     youtube: "https://www.youtube.com/@kazaelverse",
@@ -32,7 +33,7 @@ export const site = {
     { value: 6, suffix: "", label: "studi kasus" },
     { value: 13, suffix: "", label: "repositori publik" },
     { value: 20, suffix: "+", label: "video diproduksi" },
-    { value: 3.79, suffix: "", label: "IPK semester 1–4" },
+    { value: 3.79, suffix: "", label: "IPK semester 1, 4" },
   ],
 } as const;
 

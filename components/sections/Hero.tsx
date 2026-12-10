@@ -62,7 +62,7 @@ export function Hero({ windowProjects }: { windowProjects: Project[] }) {
             <div className="lg:pl-6">
               <AppWindow items={windowProjects.slice(0, 3)} />
               <p className="mono mt-4 text-[8.5px] leading-relaxed sm:text-right">
-                Tangkapan layar asli dari aplikasi — klik tab untuk berganti
+                Tangkapan layar asli dari aplikasi · klik tab untuk berganti
               </p>
             </div>
           </div>

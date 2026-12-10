@@ -28,7 +28,7 @@ export function About() {
                 Di luar kode, saya mengelola <em>Kazaelverse</em>: channel
                 edukasi sains dan sejarah yang saya riset, tulis, narasikan, dan
                 sunting sendiri. Kebiasaan itu melatih satu hal yang jarang
-                dilatih di bangku kuliah — menjelaskan hal rumit dengan
+                dilatih di bangku kuliah, menjelaskan hal rumit dengan
                 sederhana. Keterampilan yang sama berguna saat menulis
                 dokumentasi dan berbicara dengan pengguna.
               </p>

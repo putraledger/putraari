@@ -1,7 +1,7 @@
 export const principles = [
   {
     title: "Pahami masalahnya dulu",
-    body: "Saya mulai dari alur yang berjalan sekarang — bukan dari framework. Keputusan teknis baru masuk setelah tahu data apa yang berpindah dan siapa yang memakainya.",
+    body: "Saya mulai dari alur yang berjalan sekarang, bukan dari framework. Keputusan teknis baru masuk setelah tahu data apa yang berpindah dan siapa yang memakainya.",
   },
   {
     title: "Bangun versi terkecil yang benar-benar jalan",
@@ -9,6 +9,6 @@ export const principles = [
   },
   {
     title: "Rapikan sebelum ditinggalkan",
-    body: "Logika yang rumit dipisahkan dari antarmuka dan diberi pengujian, supaya enam bulan kemudian masih bisa dibaca — oleh saya sendiri maupun orang lain.",
+    body: "Logika yang rumit dipisahkan dari antarmuka dan diberi pengujian, supaya enam bulan kemudian masih bisa dibaca, oleh saya sendiri maupun orang lain.",
   },
 ];

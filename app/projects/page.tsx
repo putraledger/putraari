@@ -55,9 +55,9 @@ export default function ProjectsPage() {
             <div>
               <span className="mono text-[9px]">Legenda status</span>
               <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
-                <strong className="font-medium text-ink">Live</strong> — dapat
+                <strong className="font-medium text-ink">Live</strong>: dapat
                 diakses publik. <strong className="font-medium text-ink">Repo publik</strong>{" "}
-                — kode tersedia. <strong className="font-medium text-ink">Lokal</strong> — berjalan
+               : kode tersedia. <strong className="font-medium text-ink">Lokal</strong>: berjalan
                 di mesin pengembangan.
               </p>
             </div>

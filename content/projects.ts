@@ -11,7 +11,7 @@ export const projects: Project[] = [
     year: "2026",
     categories: ["Web App", "Full-stack", "Basis Data"],
     status: ["lokal", "repo"],
-    role: "Full-stack — skema database, API, antarmuka, alur verifikasi",
+    role: "Full-stack: skema database, API, antarmuka, alur verifikasi",
     summary:
       "Portal event kampus dengan registrasi tiket, verifikasi pembayaran manual, presensi, sanggahan kehadiran, dan distribusi e-sertifikat.",
     problem:
@@ -19,7 +19,7 @@ export const projects: Project[] = [
     approach: [
       "Memodelkan 11 tabel ternormalisasi (3NF) dengan foreign key, unique constraint, dan check constraint untuk event, kategori tiket, registrasi, pembayaran, kehadiran, sanggahan, sertifikat, dan feedback.",
       "Memindahkan aturan bisnis ke database: 3 trigger menyinkronkan kehadiran dan sanggahan, sementara 5 stored procedure ber-transaction menangani pendaftaran, verifikasi pembayaran, tiket kedaluwarsa, dan klaim sertifikat.",
-      "Membangun antarmuka Next.js dengan tiga peran — peserta, panitia, dan admin pusat — yang berbagi satu sumber data dan menampilkan sisa kuota tiket secara real-time.",
+      "Membangun antarmuka Next.js dengan tiga peran (peserta, panitia, dan admin pusat) yang berbagi satu sumber data dan menampilkan sisa kuota tiket secara real-time.",
     ],
     features: [
       "Registrasi event dengan kategori tiket dan kuota real-time",
@@ -43,7 +43,7 @@ export const projects: Project[] = [
     ],
     outcome: [
       "Skema diuji lewat enam skenario penilaian DBMS (TC-DBMS-01 sampai TC-DBMS-06).",
-      "Aturan kampus — seperti tiket khusus mahasiswa UNPERBA — ditegakkan di level database, bukan hanya di antarmuka.",
+      "Aturan kampus, seperti tiket khusus mahasiswa UNPERBA, ditegakkan di level database, bukan hanya di antarmuka.",
       "Panitia dapat memverifikasi pembayaran, menyelesaikan sanggahan, dan menerbitkan sertifikat dari satu dasbor.",
     ],
     note:
@@ -108,16 +108,15 @@ export const projects: Project[] = [
     slug: "simatu",
     title: "SIMATU",
     subtitle: "Sistem manajemen tugas akademik dengan notifikasi Telegram.",
-    year: "2026",
     categories: ["Web App", "Full-stack"],
     status: ["live"],
-    role: "Full-stack — skema data, backend, antarmuka, integrasi bot",
+    role: "Full-stack: skema data, backend, antarmuka, integrasi bot",
     summary:
       "Dashboard multi-peran untuk mengumpulkan tugas, memantau nilai, dan mengirim pengingat lewat bot Telegram.",
     problem:
       "Pengumuman tugas berpindah-pindah antara grup chat, papan tulis, dan pesan pribadi. Mahasiswa melewatkan tenggat, dosen kesulitan memeriksa siapa yang sudah mengumpulkan, dan rekap nilai dikerjakan manual.",
     approach: [
-      "Membangun aplikasi Next.js dengan Prisma dan PostgreSQL (Supabase) untuk mata kuliah, tugas, pengumpulan, dan nilai — satu sumber data untuk tiga peran.",
+      "Membangun aplikasi Next.js dengan Prisma dan PostgreSQL (Supabase) untuk mata kuliah, tugas, pengumpulan, dan nilai, satu sumber data untuk tiga peran.",
       "Autentikasi NextAuth dengan otorisasi berbasis peran: mahasiswa, dosen, dan admin hanya melihat data serta aksi yang relevan.",
       "Menghubungkan akun mahasiswa ke Chat ID Telegram melalui bot, sehingga pengingat tenggat dan perubahan status tugas dikirim otomatis, bukan bergantung pada grup chat.",
       "Menyediakan dashboard ringkas per peran: beban SKS, tugas aktif, rekap pengumpulan, serta halaman keamanan akun.",
@@ -166,17 +165,16 @@ export const projects: Project[] = [
     slug: "smartshift",
     title: "SmartShift Algo SA",
     subtitle: "Penjadwalan shift bulanan otomatis dengan Simulated Annealing.",
-    year: "2026",
     categories: ["Algoritma", "Web App"],
     status: ["repo"],
-    role: "Full-stack — model data, algoritma optimasi, API, antarmuka admin",
+    role: "Full-stack: model data, algoritma optimasi, API, antarmuka admin",
     summary:
-      "Menghasilkan jadwal shift yang mematuhi kapasitas, mencegah jadwal ganda, dan menghormati cuti — tanpa disusun manual.",
+      "Menghasilkan jadwal shift yang mematuhi kapasitas, mencegah jadwal ganda, dan menghormati cuti, tanpa disusun manual.",
     problem:
       "Menyusun jadwal shift untuk banyak karyawan secara manual rawan bentrok: satu orang masuk dua shift di hari yang sama, kapasitas shift tidak terpenuhi, atau karyawan yang sedang cuti tetap dijadwalkan.",
     approach: [
       "Jadwal direpresentasikan sebagai struktur hari → shift → daftar karyawan, lalu dinilai dengan fungsi penalti. Kapasitas shift yang kurang, karyawan terjadwal ganda, dan bentrok dengan cuti masing-masing menambah penalti.",
-      "Solusi awal dibangkitkan secara acak, lalu diperbaiki dengan Simulated Annealing — suhu awal 1000 dan pendinginan 0,98 per iterasi — sehingga sistem dapat menerima langkah sementara yang lebih buruk untuk keluar dari optimum lokal.",
+      "Solusi awal dibangkitkan secara acak, lalu diperbaiki dengan Simulated Annealing, suhu awal 1000 dan pendinginan 0,98 per iterasi, sehingga sistem dapat menerima langkah sementara yang lebih buruk untuk keluar dari optimum lokal.",
       "Backend FastAPI menyimpan karyawan, shift, cuti, dan absensi. Frontend React memisahkan tampilan admin dan karyawan, termasuk ekspor jadwal ke PDF.",
     ],
     features: [
@@ -201,7 +199,7 @@ export const projects: Project[] = [
     ],
     outcome: [
       "Menghasilkan jadwal penuh untuk seluruh periode aktif dalam satu proses generate.",
-      "Konflik kapasitas, jadwal ganda, dan cuti ditangani sebagai penalti yang dapat ditelusuri — bukan diperbaiki manual satu per satu.",
+      "Konflik kapasitas, jadwal ganda, dan cuti ditangani sebagai penalti yang dapat ditelusuri, bukan diperbaiki manual satu per satu.",
       "Alur admin dan karyawan terpisah, sehingga tiap peran hanya melihat data yang relevan.",
     ],
     links: {
@@ -248,10 +246,9 @@ export const projects: Project[] = [
     slug: "antrian-mabar",
     title: "Sistem Antrian Mabar VIP",
     subtitle: "Antrian streaming yang adil: Fast Track, FIFO, dan empat slot per sesi.",
-    year: "2026",
     categories: ["Web App", "Backend"],
     status: ["repo"],
-    role: "Backend dan logika antrian — skema, queue engine, alur pemesanan",
+    role: "Backend dan logika antrian: skema, queue engine, alur pemesanan",
     summary:
       "Mesin antrian untuk streamer: penonton mendapat urutan yang bisa dilacak, pembayaran tercatat, dan slot sesi tidak pernah kelebihan.",
     problem:
@@ -328,10 +325,9 @@ export const projects: Project[] = [
     slug: "sobat",
     title: "SOBAT",
     subtitle: "Katalog sewa perlengkapan camping dan pendakian.",
-    year: "2026",
     categories: ["Web App"],
     status: ["lokal"],
-    role: "Full-stack — antarmuka, katalog, pengelolaan barang",
+    role: "Full-stack: antarmuka, katalog, pengelolaan barang",
     summary:
       "Halaman katalog dengan harga sewa harian dan panel pengelolaan barang untuk usaha penyewaan alat outdoor.",
     problem:
@@ -375,7 +371,7 @@ export const projects: Project[] = [
   {
     slug: "kazaelverse",
     title: "Kazaelverse",
-    subtitle: "Channel edukasi sains dan sejarah — dari naskah sampai thumbnail.",
+    subtitle: "Channel edukasi sains dan sejarah, dari naskah sampai thumbnail.",
     year: "2026",
     categories: ["Konten"],
     status: ["live"],
@@ -501,7 +497,7 @@ export const archive: ArchiveItem[] = [
     href: "https://github.com/putraledger/SourceCode-BTS-Putra-Ari-Satria",
   },
   {
-    title: "Stack — Bab 6",
+    title: "Stack Bab 6",
     year: "2026",
     stack: "C++",
     note: "Implementasi stack untuk tugas struktur data.",

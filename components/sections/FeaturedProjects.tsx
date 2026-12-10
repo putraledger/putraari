@@ -32,7 +32,7 @@ export function FeaturedProjects() {
         <Reveal>
           <div className="mt-10 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
             <p className="max-w-lg text-[13px] leading-relaxed text-muted">
-              {archive.length} project lain tetap saya catat di arsip — termasuk
+              {archive.length} project lain tetap saya catat di arsip, termasuk
               latihan struktur data dan eksperimen antarmuka yang belum layak
               dijadikan studi kasus.
             </p>

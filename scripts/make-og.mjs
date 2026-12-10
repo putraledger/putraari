@@ -109,8 +109,8 @@ function template({ eyebrow, title, subtitle, footer, tint }) {
   <div class="og">
     <div class="top">
       <div class="brand">
-        <div class="mark">P</div>
-        <div><div class="name">Putra</div><div class="role">Full-stack Developer</div></div>
+        <div class="mark">PA</div>
+        <div><div class="name">Putra Ari</div><div class="role">Full-stack Developer</div></div>
       </div>
       <div class="eyebrow">${mono(eyebrow)}</div>
     </div>
@@ -139,10 +139,10 @@ async function run() {
     {
       file: "default.png",
       eyebrow: "Portofolio",
-      title: "Putra — Full-stack Developer",
+      title: "Putra Ari · Full-stack Developer",
       subtitle:
         "Membangun sistem web yang selesai: akademik, antrian streaming, penjadwalan shift, dan produksi konten.",
-      footer: "github.com/putraledger",
+      footer: "putraari.vercel.app",
       tint: "#8b6cff",
     },
     ...projectCards.map((project) => ({

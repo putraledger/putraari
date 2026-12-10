@@ -24,7 +24,7 @@ export type Project = {
   slug: string;
   title: string;
   subtitle: string;
-  year: string;
+  year?: string;
   categories: string[];
   status: StatusKind[];
   role: string;

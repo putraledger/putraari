@@ -29,7 +29,6 @@ export function ArchiveList() {
                 <span className="text-[13.5px] tracking-tight">
                   {item.title}
                 </span>
-                <span className="mono ml-2 text-[8.5px]">{item.year}</span>
               </div>
               <div className="col-span-2 sm:col-span-1">
                 <p className="text-[12px] leading-relaxed text-muted">

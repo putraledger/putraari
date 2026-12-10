@@ -15,7 +15,7 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "CV",
-  description: `CV ${site.name} — ${site.headlineRole}. IPK 3.79, full-stack developer, dan kreator konten.`,
+  description: `CV ${site.name}, ${site.headlineRole}. IPK 3.79, full-stack developer, dan kreator konten.`,
   alternates: { canonical: "/cv/" },
 };
 
@@ -28,7 +28,7 @@ export default function CvPage() {
     site.phone,
     "github.com/putraledger",
     "youtube.com/@kazaelverse",
-    "portofolio-two-beige-77.vercel.app",
+    "putraari.vercel.app",
   ];
 
   return (
@@ -97,7 +97,7 @@ export default function CvPage() {
                 <div key={`${item.period}-${item.title}`} className="cv-item">
                   <div className="cv-item-head">
                     <h3>
-                      {item.title} — {item.org}
+                      {item.title} di {item.org}
                     </h3>
                     <span className="cv-period">{item.period}</span>
                   </div>
@@ -118,7 +118,9 @@ export default function CvPage() {
                 <div key={project.slug} className="cv-item">
                   <div className="cv-item-head">
                     <h3>{project.title}</h3>
-                    <span className="cv-period">{project.year}</span>
+                    {project.year ? (
+                      <span className="cv-period">{project.year}</span>
+                    ) : null}
                   </div>
                   <p>{project.summary}</p>
                   <p className="cv-stack">

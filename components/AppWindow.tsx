@@ -16,7 +16,7 @@ export function AppWindow({ items }: Props) {
   const href = current.links?.live ?? current.links?.extra?.[0]?.href;
   const urlLabel = href
     ? href.replace(/^https?:\/\//, "")
-    : `${current.slug} — lingkungan lokal`;
+    : `${current.slug} · lingkungan lokal`;
 
   if (!media) return null;
 

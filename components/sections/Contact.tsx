@@ -60,7 +60,7 @@ export function Contact() {
           <Reveal className="lg:col-span-5">
             <p className="max-w-[42ch] text-[14px] leading-[1.8] text-muted">
               Saya terbuka untuk magang, pekerjaan lepas, dan kolaborasi project
-              web. Ceritakan masalah atau alur yang ingin dibangun — saya akan
+              web. Ceritakan masalah atau alur yang ingin dibangun, saya akan
               jawab dengan pendekatan yang paling masuk akal, bukan daftar
               teknologi.
             </p>
