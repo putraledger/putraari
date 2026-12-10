@@ -18,7 +18,14 @@ export function ProofBar() {
                 ) : null}
                 <div className="pl-0 sm:pl-6">
                   <span className="display text-[clamp(2rem,4vw,2.9rem)] text-gold">
-                    <CountUp value={stat.value} suffix={stat.suffix} />
+                    {Number.isInteger(stat.value) ? (
+                      <CountUp value={stat.value} suffix={stat.suffix} />
+                    ) : (
+                      <span className="tabular-nums">
+                        {stat.value.toFixed(2)}
+                        {stat.suffix}
+                      </span>
+                    )}
                   </span>
                   <p className="mono mt-2 text-[8.5px] leading-relaxed">
                     {stat.label}

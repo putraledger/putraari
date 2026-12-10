@@ -42,7 +42,7 @@ export function Nav() {
           <Link prefetch={false}
             href="/"
             className="group flex items-center gap-3"
-            aria-label={`${site.name} — beranda`}
+            aria-label={`${site.displayName} — beranda`}
           >
             <span className="relative grid h-9 w-9 place-items-center border border-line-strong bg-bg text-[13px] font-semibold tracking-tight transition-colors group-hover:border-accent">
               {site.initials}
@@ -50,7 +50,7 @@ export function Nav() {
             </span>
             <span className="leading-none">
               <span className="block text-[13.5px] font-semibold tracking-tight">
-                {site.name}
+                {site.displayName}
               </span>
               <span className="mono mt-1 block text-[9px] tracking-[0.2em]">
                 {site.role}

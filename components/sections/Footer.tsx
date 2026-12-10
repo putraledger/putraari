@@ -10,7 +10,7 @@ export function Footer() {
             {site.initials}
           </span>
           <div>
-            <p className="text-[12.5px] font-medium">{site.name}</p>
+            <p className="text-[12.5px] font-medium">{site.displayName}</p>
             <p className="mono mt-0.5 text-[8.5px]">
               {site.role} · {site.location}
             </p>

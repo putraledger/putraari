@@ -186,9 +186,10 @@ Beberapa repositori membutuhkan PostgreSQL sehingga belum dijalankan ulang.
 
 ## Yang masih perlu dilengkapi
 
-- [ ] Nama lengkap dan email di `content/site.ts`
-- [ ] Pendidikan, pengalaman, sertifikasi di `content/cv.ts`
+- [x] Nama lengkap, email, dan telepon di `content/site.ts`
+- [x] Pendidikan dan pengalaman di `content/cv.ts`
+- [ ] Sertifikasi (kosongkan bagian ini kalau belum ada)
 - [ ] Screenshot tambahan untuk SIMATU, SOBAT, dan Kazaelverse
 - [ ] Domain final
-- [ ] Repositori portofolio di GitHub + deploy
+- [ ] Repositori portofolio di GitHub (deploy Vercel sudah aktif)
 

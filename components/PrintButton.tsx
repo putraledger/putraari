@@ -2,12 +2,8 @@
 
 export function PrintButton() {
   return (
-    <button
-      type="button"
-      onClick={() => window.print()}
-      className="btn btn-primary no-print"
-    >
-      Unduh PDF <span className="arrow">↓</span>
+    <button type="button" onClick={() => window.print()} className="btn no-print">
+      Cetak
     </button>
   );
 }

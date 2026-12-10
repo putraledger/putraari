@@ -17,11 +17,12 @@ export function About() {
           <Reveal className="lg:col-span-6">
             <div className="max-w-[54ch] space-y-5 text-[14.5px] leading-[1.85] text-muted">
               <p>
-                Saya belajar dengan membangun hal yang benar-benar dipakai:
-                sistem akademik yang kini berjalan di produksi, mesin antrian
-                untuk streamer, dan penjadwal shift dengan algoritma optimasi.
-                Sebagian masih berjalan lokal, satu sudah live — dan keduanya
-                saya tuliskan apa adanya di sini.
+                Mahasiswa Informatika semester 5 di Universitas Perwira
+                Purbalingga dengan IPK 3.79. Saya belajar dengan membangun hal
+                yang benar-benar dipakai: sistem akademik yang kini berjalan di
+                produksi, portal event kampus berbasis basis data ternormalisasi,
+                mesin antrian untuk streamer, dan penjadwal shift dengan
+                algoritma optimasi.
               </p>
               <p>
                 Di luar kode, saya mengelola <em>Kazaelverse</em>: channel

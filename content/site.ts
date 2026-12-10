@@ -1,18 +1,20 @@
 /**
  * Data identitas situs.
- * Semua yang bertanda TODO diisi setelah CV final diterima.
  */
 export const site = {
-  name: "Putra", // TODO: nama lengkap / nama tampil
-  initials: "P",
+  name: "Putra Ari Satria",
+  displayName: "Putra",
+  initials: "PA",
   role: "Full-stack Developer",
   roleSecondary: "Content Creator",
-  location: "Indonesia", // TODO: kota
-  available: "Terbuka untuk magang, freelance, dan kolaborasi",
+  headlineRole: "Mahasiswa Informatika · Full-stack Developer",
+  location: "Purbalingga, Jawa Tengah",
+  email: "putraledger@gmail.com",
+  phone: "085975219206",
+  available: "Terbuka untuk magang dan kolaborasi",
   headline: "Saya membangun perangkat lunak yang selesai — bukan sekadar demo.",
   intro:
-    "Full-stack developer yang bekerja dari skema data sampai antarmuka. Enam karya terakhir: portal event kampus dengan basis data ternormalisasi, sistem akademik yang berjalan di produksi, penjadwal shift berbasis algoritma optimasi, mesin antrian streaming, platform sewa alat outdoor, dan channel edukasi yang saya kelola sendiri.",
-  email: "", // TODO: isi email — tombol otomatis muncul
+    "Mahasiswa Informatika semester 5 dengan IPK 3.79. Membangun aplikasi web dari skema database sampai antarmuka — termasuk sistem akademik yang berjalan di produksi — dan mengelola channel edukasi sains sendiri.",
   links: {
     github: "https://github.com/putraledger",
     youtube: "https://www.youtube.com/@kazaelverse",
@@ -22,14 +24,15 @@ export const site = {
     "Flask",
     "FastAPI",
     "React",
-    "SQLAlchemy",
+    "Next.js",
+    "PostgreSQL",
     "Telegram Bot API",
   ],
   stats: [
-    { value: 6, suffix: "", label: "karya terdokumentasi" },
+    { value: 6, suffix: "", label: "studi kasus" },
     { value: 11, suffix: "", label: "repositori publik" },
-    { value: 1, suffix: "", label: "aplikasi live" },
     { value: 20, suffix: "+", label: "video diproduksi" },
+    { value: 3.79, suffix: "", label: "IPK semester 1–4" },
   ],
 } as const;
 

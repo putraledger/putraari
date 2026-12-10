@@ -114,7 +114,8 @@ export const projects: Project[] = [
     problem:
       "Pengumuman tugas berpindah-pindah antara grup chat, papan tulis, dan pesan pribadi. Mahasiswa melewatkan tenggat, dosen kesulitan memeriksa siapa yang sudah mengumpulkan, dan rekap nilai dikerjakan manual.",
     approach: [
-      "Membagi aplikasi menjadi tiga peran — mahasiswa, dosen, dan admin — dengan satu sumber data untuk mata kuliah, tugas, pengumpulan, dan nilai.",
+      "Membangun aplikasi Next.js dengan Prisma dan PostgreSQL (Supabase) untuk mata kuliah, tugas, pengumpulan, dan nilai — satu sumber data untuk tiga peran.",
+      "Autentikasi NextAuth dengan otorisasi berbasis peran: mahasiswa, dosen, dan admin hanya melihat data serta aksi yang relevan.",
       "Menghubungkan akun mahasiswa ke Chat ID Telegram melalui bot, sehingga pengingat tenggat dan perubahan status tugas dikirim otomatis, bukan bergantung pada grup chat.",
       "Menyediakan dashboard ringkas per peran: beban SKS, tugas aktif, rekap pengumpulan, serta halaman keamanan akun.",
     ],
@@ -126,10 +127,17 @@ export const projects: Project[] = [
       "Halaman keamanan akun untuk memperbarui kata sandi",
     ],
     stack: [
-      { label: "Backend", items: ["Flask", "SQLAlchemy", "Flask-Login"] },
+      {
+        label: "Backend",
+        items: ["Next.js Route Handlers", "Prisma", "NextAuth"],
+      },
+      { label: "Data", items: ["PostgreSQL", "Supabase"] },
       { label: "Integrasi", items: ["Telegram Bot API"] },
-      { label: "Frontend", items: ["Jinja2", "HTML/CSS", "JavaScript"] },
-      { label: "Infrastruktur", items: ["Vercel", "SQLite"] },
+      {
+        label: "Frontend",
+        items: ["React 19", "Tailwind CSS", "shadcn/ui"],
+      },
+      { label: "Infrastruktur", items: ["Vercel"] },
     ],
     outcome: [
       "Berjalan sebagai aplikasi live dan dapat diakses publik.",

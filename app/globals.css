@@ -399,6 +399,173 @@ button {
 }
 
 /* ------------------------------------------------------------------ */
+/*  CV document                                                        */
+/* ------------------------------------------------------------------ */
+
+.cv-paper {
+  max-width: 860px;
+  margin-inline: auto;
+  background: #ffffff;
+  color: #16161d;
+  border: 1px solid #e7e4dd;
+  padding: 52px 56px 48px;
+  box-shadow: 0 50px 120px -70px rgba(0, 0, 0, 0.9);
+  font-size: 12px;
+  line-height: 1.62;
+}
+
+.cv-paper h1 {
+  font-family: var(--font-sora), ui-sans-serif, sans-serif;
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: #101016;
+}
+
+.cv-role {
+  margin-top: 6px;
+  font-size: 12.5px;
+  color: #4b4b58;
+}
+
+.cv-head {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid #16161d;
+}
+
+.cv-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 10.5px;
+  color: #454552;
+}
+
+.cv-contact span {
+  position: relative;
+}
+
+.cv-contact span + span::before {
+  content: "·";
+  position: absolute;
+  left: -9px;
+  color: #b3b0a8;
+}
+
+.cv-section {
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd9d0;
+}
+
+.cv-section h2 {
+  font-family: var(--font-mono-tech), ui-monospace, monospace;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #3b3bbd;
+  margin-bottom: 8px;
+}
+
+.cv-section > p {
+  color: #2c2c36;
+}
+
+.cv-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cv-item-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cv-item h3 {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #101016;
+}
+
+.cv-period {
+  font-family: var(--font-mono-tech), ui-monospace, monospace;
+  font-size: 9px;
+  color: #6d6d7a;
+  white-space: nowrap;
+}
+
+.cv-sub {
+  font-size: 10.5px;
+  color: #55555f;
+}
+
+.cv-item > p {
+  color: #3a3a45;
+}
+
+.cv-stack {
+  font-family: var(--font-mono-tech), ui-monospace, monospace;
+  font-size: 8.5px !important;
+  letter-spacing: 0.02em;
+  color: #6d6d7a !important;
+  margin-top: 2px;
+}
+
+.cv-bullets {
+  margin-top: 4px;
+  padding-left: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cv-bullets li {
+  position: relative;
+  padding-left: 12px;
+  color: #3a3a45;
+}
+
+.cv-bullets li::before {
+  content: "•";
+  position: absolute;
+  left: 2px;
+  top: 0;
+  color: #3b3bbd;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.cv-skills p {
+  color: #3a3a45;
+}
+
+.cv-skills strong {
+  font-weight: 600;
+  color: #16161d;
+}
+
+.cv-note {
+  margin-top: 8px;
+  font-size: 10px;
+  color: #6d6d7a;
+  font-style: italic;
+}
+
+.cv-section-last {
+  padding-bottom: 4px;
+}
+
+/* ------------------------------------------------------------------ */
 /*  Print (CV)                                                         */
 /* ------------------------------------------------------------------ */
 
@@ -415,11 +582,16 @@ button {
 
   @page {
     size: A4;
-    margin: 14mm;
+    margin: 12mm;
+  }
+
+  html {
+    background: #fff !important;
+    color-scheme: light;
   }
 
   body {
-    background: #fff;
+    background: #fff !important;
   }
 
   body,
@@ -437,6 +609,85 @@ button {
 
   .cv-shell {
     padding: 0 !important;
+  }
+
+  .cv-page {
+    padding: 0 !important;
+    background: #fff !important;
+  }
+
+  .cv-page .wrap {
+    max-width: none;
+    padding: 0 !important;
+  }
+
+  .cv-paper {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    font-size: 9.2pt;
+    line-height: 1.45;
+  }
+
+  .cv-paper h1 {
+    font-size: 22pt;
+  }
+
+  .cv-role {
+    font-size: 9.5pt;
+    margin-top: 3pt;
+  }
+
+  .cv-head {
+    padding-bottom: 8pt;
+    border-bottom-width: 1.4pt;
+  }
+
+  .cv-contact {
+    font-size: 8.4pt;
+    gap: 2px 11px;
+    margin-top: 3pt;
+  }
+
+  .cv-section {
+    margin-top: 8pt;
+    padding-top: 4pt;
+  }
+
+  .cv-section h2 {
+    font-size: 7.4pt;
+    margin-bottom: 4pt;
+  }
+
+  .cv-item h3 {
+    font-size: 9.4pt;
+  }
+
+  .cv-period {
+    font-size: 7.6pt;
+  }
+
+  .cv-sub {
+    font-size: 8.4pt;
+  }
+
+  .cv-stack {
+    font-size: 7.4pt !important;
+  }
+
+  .cv-list {
+    gap: 5pt;
+  }
+
+  .cv-bullets {
+    gap: 2pt;
+  }
+
+  .cv-note {
+    font-size: 8pt;
+    margin-top: 5pt;
   }
 
   .section {
