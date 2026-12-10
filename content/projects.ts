@@ -10,7 +10,7 @@ export const projects: Project[] = [
       "Portal kegiatan kampus: pendaftaran, presensi, dan e-sertifikat dalam satu sistem.",
     year: "2026",
     categories: ["Web App", "Full-stack", "Basis Data"],
-    status: ["lokal"],
+    status: ["lokal", "repo"],
     role: "Full-stack — skema database, API, antarmuka, alur verifikasi",
     summary:
       "Portal event kampus dengan registrasi tiket, verifikasi pembayaran manual, presensi, sanggahan kehadiran, dan distribusi e-sertifikat.",
@@ -47,7 +47,10 @@ export const projects: Project[] = [
       "Panitia dapat memverifikasi pembayaran, menyelesaikan sanggahan, dan menerbitkan sertifikat dari satu dasbor.",
     ],
     note:
-      "Berjalan lokal di XAMPP (MariaDB 10.11) dengan skema dan data demo. Repositori belum dipublikasikan.",
+      "Berjalan lokal di XAMPP (MariaDB 10.11) dengan skema dan data demo. Kode tersedia di repositori publik.",
+    links: {
+      repo: "https://github.com/putraledger/UNPERBA-EVENT",
+    },
     media: [
       {
         src: `${IMG}/unperba-event/01-beranda.webp`,

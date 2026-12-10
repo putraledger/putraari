@@ -30,7 +30,7 @@ export const site = {
   ],
   stats: [
     { value: 6, suffix: "", label: "studi kasus" },
-    { value: 11, suffix: "", label: "repositori publik" },
+    { value: 13, suffix: "", label: "repositori publik" },
     { value: 20, suffix: "+", label: "video diproduksi" },
     { value: 3.79, suffix: "", label: "IPK semester 1–4" },
   ],

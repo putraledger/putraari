@@ -174,7 +174,7 @@ Setelah domain final diketahui, perbarui `NEXT_PUBLIC_SITE_URL` agar canonical,
 
 | Project | Status | Bukti |
 | --- | --- | --- |
-| UNPERBA Event | lokal (XAMPP + MariaDB) | 5 screenshot |
+| UNPERBA Event | lokal (XAMPP + MariaDB), repo publik | 5 screenshot |
 | SIMATU | live di Vercel | 1 screenshot |
 | SmartShift Algo SA | repo publik | 4 screenshot |
 | Sistem Antrian Mabar VIP | repo publik | 4 screenshot |
