@@ -25,7 +25,6 @@ export default function CvPage() {
   const contacts = [
     site.location,
     site.email,
-    site.phone,
     "github.com/putraledger",
     "youtube.com/@kazaelverse",
     "putraari.vercel.app",

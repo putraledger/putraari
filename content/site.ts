@@ -11,7 +11,6 @@ export const site = {
   headlineRole: "Mahasiswa Informatika · Full-stack Developer",
   location: "Purbalingga, Jawa Tengah",
   email: "putraledger@gmail.com",
-  phone: "085975219206",
   available: "Terbuka untuk magang dan kolaborasi",
   headline: "Saya membangun perangkat lunak yang selesai, bukan sekadar demo.",
   intro:
