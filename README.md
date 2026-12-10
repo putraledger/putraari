@@ -1,5 +1,7 @@
 # Portofolio — Putra
 
+**Live:** https://portofolio-two-beige-77.vercel.app
+
 Situs portofolio statis yang dibangun dengan Next.js 16 (App Router), TypeScript,
 dan Tailwind CSS v4. Semua konten berada di folder `content/`, sehingga menambah
 project atau memperbarui data tidak perlu menyentuh komponen.
