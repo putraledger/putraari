@@ -28,15 +28,11 @@ export function Tilt({ children, className, max = 4.5 }: TiltProps) {
     if (!el) return;
 
     const rect = el.getBoundingClientRect();
-    const x = (event.clientX - rect.left) / rect.width;
-    const y = (event.clientY - rect.top) / rect.height;
-    const px = x - 0.5;
-    const py = y - 0.5;
+    const px = (event.clientX - rect.left) / rect.width - 0.5;
+    const py = (event.clientY - rect.top) / rect.height - 0.5;
 
     el.style.setProperty("--ry", `${(px * max).toFixed(2)}deg`);
     el.style.setProperty("--rx", `${(-py * max).toFixed(2)}deg`);
-    el.style.setProperty("--px", `${(x * 100).toFixed(1)}%`);
-    el.style.setProperty("--py", `${(y * 100).toFixed(1)}%`);
   };
 
   return (

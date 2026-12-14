@@ -88,23 +88,6 @@ button {
   border-radius: 2px;
 }
 
-.skip-link {
-  position: fixed;
-  top: -4rem;
-  left: 1rem;
-  z-index: 100;
-  padding: 0.7rem 1rem;
-  border: 1px solid var(--line-strong);
-  background: var(--ink);
-  color: var(--bg);
-  font-size: 13px;
-  transition: top 0.2s ease;
-}
-
-.skip-link:focus {
-  top: 1rem;
-}
-
 /* ------------------------------------------------------------------ */
 /*  Layout helpers                                                     */
 /* ------------------------------------------------------------------ */
@@ -269,47 +252,6 @@ button {
 }
 
 /* ------------------------------------------------------------------ */
-/*  Hero entrance                                                      */
-/* ------------------------------------------------------------------ */
-
-.hero-line {
-  display: block;
-  overflow: hidden;
-  padding-bottom: 0.1em;
-  margin-bottom: -0.1em;
-}
-
-.hero-line > span {
-  display: block;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .hero-line > span {
-    transform: translateY(115%);
-    animation: hero-line-in 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    animation-delay: calc(120ms + var(--i, 0) * 90ms);
-  }
-
-  .hero-fade {
-    opacity: 0;
-    animation: hero-fade-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-    animation-delay: var(--d, 0ms);
-  }
-}
-
-@keyframes hero-line-in {
-  to {
-    transform: none;
-  }
-}
-
-@keyframes hero-fade-in {
-  to {
-    opacity: 1;
-  }
-}
-
-/* ------------------------------------------------------------------ */
 /*  Reveal on scroll                                                   */
 /* ------------------------------------------------------------------ */
 
@@ -373,117 +315,6 @@ button {
   text-overflow: ellipsis;
 }
 
-.frame-progress {
-  transform-origin: left;
-  animation: frame-progress 6.5s linear forwards;
-}
-
-@keyframes frame-progress {
-  from {
-    transform: scaleX(0);
-  }
-  to {
-    transform: scaleX(1);
-  }
-}
-
-/* ------------------------------------------------------------------ */
-/*  System specimen                                                    */
-/* ------------------------------------------------------------------ */
-
-.specimen {
-  border: 1px solid var(--line-strong);
-  border-radius: 4px;
-  background: var(--surface);
-  box-shadow: var(--shadow);
-}
-
-.specimen-line {
-  background: var(--line-strong);
-  transform-origin: top;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .specimen-line {
-    animation: specimen-line 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both;
-  }
-}
-
-@keyframes specimen-line {
-  from {
-    transform: scaleY(0);
-  }
-  to {
-    transform: scaleY(1);
-  }
-}
-
-.specimen-node {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  place-items: center;
-  width: 22px;
-  height: 22px;
-  border: 1px solid var(--line-strong);
-  border-radius: 2px;
-  background: var(--surface);
-  color: var(--muted);
-  font-family: var(--font-mono-tech), ui-monospace, monospace;
-  font-size: 8px;
-  letter-spacing: 0.04em;
-  transition: border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.specimen-node[data-active="true"] {
-  border-color: var(--accent);
-  color: var(--accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent);
-}
-
-.specimen-packet {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  z-index: 1;
-  width: 6px;
-  height: 6px;
-  margin-left: -3px;
-  border-radius: 999px;
-  background: var(--accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent),
-    0 0 12px color-mix(in srgb, var(--accent) 45%, transparent);
-  opacity: 0;
-  pointer-events: none;
-}
-
-.specimen-caption {
-  font-size: 8.5px;
-  letter-spacing: 0.14em;
-}
-
-.motion-off {
-  display: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .motion-on {
-    display: none;
-  }
-
-  .motion-off {
-    display: inline;
-  }
-
-  .motion-hide {
-    display: none !important;
-  }
-
-  .specimen-packet {
-    display: none;
-  }
-}
-
 /* ------------------------------------------------------------------ */
 /*  Cards & links                                                      */
 /* ------------------------------------------------------------------ */
@@ -497,34 +328,9 @@ button {
     transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  background: radial-gradient(
-    260px circle at var(--px, 50%) var(--py, 0%),
-    color-mix(in srgb, var(--accent) 13%, transparent),
-    transparent 70%
-  );
-  opacity: 0;
-  transition: opacity 0.4s ease;
-}
-
-.card > * {
-  position: relative;
-  z-index: 1;
-}
-
 .card:hover {
   border-color: color-mix(in srgb, var(--accent) 55%, var(--line-strong));
   background: var(--surface);
-}
-
-.card:hover::before {
-  opacity: 1;
 }
 
 .underline-slide {
@@ -590,18 +396,6 @@ button {
 
 ::view-transition-new(root) {
   z-index: 2;
-}
-
-/* Filter project: kartu yang bertahan bergerak, kartu baru memudar masuk. */
-.vt-filter::view-transition-group(*) {
-  animation-duration: 0.5s;
-  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.vt-filter::view-transition-old(*),
-.vt-filter::view-transition-new(*) {
-  animation-duration: 0.4s;
-  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* ------------------------------------------------------------------ */

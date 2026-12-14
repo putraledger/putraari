@@ -108,20 +108,12 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
-        <noscript>
-          <style>{`[data-reveal]{opacity:1!important;transform:none!important}`}</style>
-        </noscript>
       </head>
       <body className="min-h-dvh">
-        <a href="#main" className="skip-link">
-          Lewati ke konten
-        </a>
         <Spotlight />
         <div className="grain" aria-hidden="true" />
         <Nav />
-        <main id="main" className="relative z-10">
-          {children}
-        </main>
+        <main className="relative z-10">{children}</main>
       </body>
     </html>
   );

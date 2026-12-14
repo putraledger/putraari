@@ -6,14 +6,6 @@ Situs portofolio statis yang dibangun dengan Next.js 16 (App Router), TypeScript
 dan Tailwind CSS v4. Semua konten berada di folder `content/`, sehingga menambah
 project atau memperbarui data tidak perlu menyentuh komponen.
 
-Hero memakai **spesimen sistem**: tiga lapisan data → logika → antarmuka yang
-bisa dipilih, dengan pulse sinyal dari [anime.js](https://animejs.com). Sisanya
-memakai [Motion](https://motion.dev) untuk transisi project, tab, dan indikator
-navigasi. Filter di `/projects/` memakai View Transitions API dengan fallback
-biasa bila browser tidak mendukung. Semua animasi mengikuti
-`prefers-reduced-motion`; rotasi project berhenti saat kursor atau fokus berada
-di atasnya, dan bisa dijeda lewat tombol di panel.
-
 ## Menjalankan
 
 ```bash
@@ -102,11 +94,6 @@ Edit `content/projects.ts`. Satu entri minimal:
   featured: true,
 }
 ```
-
-Spesimen di hero membaca tiga kelompok `stack`: **data** (`Basis data`/`Data`),
-**logika** (`Backend`/`Algoritma`/`Integrasi`/`Logika`), dan **antarmuka**
-(`Frontend`/`Antarmuka`/`Visual`). Pertahankan label tersebut agar lapisan
-spesimen terisi saat project muncul di hero.
 
 Status yang ditampilkan di kartu:
 
@@ -202,7 +189,7 @@ Beberapa repositori membutuhkan PostgreSQL sehingga belum dijalankan ulang.
 - [x] Nama lengkap, email, dan telepon di `content/site.ts`
 - [x] Pendidikan dan pengalaman di `content/cv.ts`
 - [ ] Sertifikasi (kosongkan bagian ini kalau belum ada)
-- [x] Screenshot untuk SIMATU, SOBAT, dan Kazaelverse
+- [ ] Screenshot tambahan untuk SIMATU, SOBAT, dan Kazaelverse
 - [ ] Domain final
 - [ ] Repositori portofolio di GitHub (deploy Vercel sudah aktif)
 
