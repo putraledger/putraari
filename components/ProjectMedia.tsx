@@ -32,7 +32,8 @@ export function ProjectMedia({
         src={media.variants?.dark ?? media.src}
         alt={media.alt}
         fill
-        priority={priority}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "auto"}
         sizes={sizes}
         className={cn(
           "object-cover object-top transition-transform duration-700 ease-out",
@@ -44,7 +45,8 @@ export function ProjectMedia({
           src={light}
           alt={media.alt}
           fill
-          priority={priority}
+          loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : "auto"}
           sizes={sizes}
           className="only-light object-cover object-top transition-transform duration-700 ease-out"
         />

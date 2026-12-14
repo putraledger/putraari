@@ -5,6 +5,22 @@ import { ProjectMedia } from "./ProjectMedia";
 import { StatusTag } from "./StatusTag";
 import { Tilt } from "./Tilt";
 
+const monograms: Record<string, string> = {
+  "antrian-mabar": "AM",
+  sobat: "SB",
+  kazaelverse: "KV",
+};
+
+function monogramFor(project: Project) {
+  if (monograms[project.slug]) return monograms[project.slug];
+  return project.title
+    .split(/\s+/)
+    .map((word) => word[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
+}
+
 function Cover({ project, index }: { project: Project; index: number }) {
   const media = project.media[0];
 
@@ -39,15 +55,38 @@ function Cover({ project, index }: { project: Project; index: number }) {
             "repeating-linear-gradient(115deg, var(--line) 0 1px, transparent 1px 26px)",
         }}
       />
+
+      <span
+        className="display pointer-events-none absolute -right-3 top-1/2 -translate-y-1/2 select-none text-[clamp(6.5rem,13vw,9.5rem)] leading-none tracking-[-0.08em] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+        style={{
+          color: project.tint ?? "var(--accent)",
+          opacity: 0.16,
+        }}
+        aria-hidden
+      >
+        {monogramFor(project)}
+      </span>
+
+      <span
+        className="pointer-events-none absolute inset-3 border border-line/70"
+        aria-hidden
+      />
+
       <div className="relative flex h-full flex-col justify-between p-5 sm:p-6">
-        <span className="mono text-[9.5px]">Screenshot menyusul</span>
-        <div className="space-y-1.5">
+        <div className="flex items-center justify-between gap-4">
+          <span className="mono text-[9.5px]">Sampul tipografi</span>
+          <span className="mono text-[9.5px]">{formatIndex(index)}</span>
+        </div>
+        <div className="max-w-[75%] space-y-1.5">
           {stack.map((item, i) => (
             <div key={item} className="flex items-center gap-2.5">
               <span
                 className="h-px w-4 shrink-0"
                 style={{
-                  background: i === 0 ? project.tint ?? "var(--accent)" : "var(--line-strong)",
+                  background:
+                    i === 0
+                      ? project.tint ?? "var(--accent)"
+                      : "var(--line-strong)",
                 }}
               />
               <span className="font-mono text-[11px] tracking-wide text-muted">
@@ -56,9 +95,6 @@ function Cover({ project, index }: { project: Project; index: number }) {
             </div>
           ))}
         </div>
-        <span className="display pointer-events-none absolute -bottom-5 right-3 select-none text-[104px] leading-none text-ink/5">
-          {formatIndex(index)}
-        </span>
       </div>
     </div>
   );

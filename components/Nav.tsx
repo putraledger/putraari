@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { motion, useReducedMotion } from "motion/react";
 import { nav, site } from "@/content/site";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "./ThemeToggle";
@@ -10,6 +12,9 @@ export function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [progress, setProgress] = useState(0);
+  const [activeSection, setActiveSection] = useState("");
+  const pathname = usePathname();
+  const reduce = useReducedMotion();
 
   useEffect(() => {
     const onScroll = () => {
@@ -32,6 +37,50 @@ export function Nav() {
     };
   }, [open]);
 
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  useEffect(() => {
+    const main = document.getElementById("main");
+    if (!main) return;
+    if (open) {
+      main.setAttribute("inert", "");
+    } else {
+      main.removeAttribute("inert");
+    }
+    return () => main.removeAttribute("inert");
+  }, [open]);
+
+  useEffect(() => {
+    if (pathname !== "/") return;
+
+    const elements = nav
+      .map((item) => item.href.split("#")[1])
+      .filter(Boolean)
+      .map((id) => document.getElementById(id))
+      .filter((el): el is HTMLElement => Boolean(el));
+
+    if (!elements.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) setActiveSection(entry.target.id);
+        }
+      },
+      { rootMargin: "-35% 0px -55% 0px", threshold: 0 },
+    );
+
+    elements.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, [pathname]);
+
   return (
     <>
       <header
@@ -39,8 +88,10 @@ export function Nav() {
         className="nav-shell fixed inset-x-0 top-0 z-50"
       >
         <div className="wrap flex h-[68px] items-center justify-between gap-6">
-          <Link prefetch={false}
+          <Link
+            prefetch={false}
             href="/"
+            onClick={() => setOpen(false)}
             className="group flex items-center gap-3"
             aria-label={`${site.displayName} · beranda`}
           >
@@ -59,21 +110,41 @@ export function Nav() {
           </Link>
 
           <nav className="hidden items-center gap-7 md:flex" aria-label="Navigasi utama">
-            {nav.map((item) => (
-              <Link prefetch={false}
-                key={item.href}
-                href={item.href}
-                className="underline-slide text-[12.5px] text-muted transition-colors hover:text-ink"
-              >
-                {item.label}
-              </Link>
-            ))}
+            {nav.map((item) => {
+              const id = item.href.split("#")[1] ?? "";
+              const isActive = pathname === "/" && activeSection === id;
+              return (
+                <Link
+                  prefetch={false}
+                  key={item.href}
+                  href={item.href}
+                  aria-current={isActive ? "location" : undefined}
+                  className={cn(
+                    "relative text-[12.5px] transition-colors",
+                    isActive
+                      ? "text-ink"
+                      : "underline-slide text-muted hover:text-ink",
+                  )}
+                >
+                  {item.label}
+                  {isActive ? (
+                    <motion.span
+                      layoutId="nav-active-section"
+                      transition={{ duration: reduce ? 0 : 0.35, ease: [0.22, 1, 0.36, 1] }}
+                      className="absolute -bottom-2 left-0 right-0 h-px bg-accent"
+                    />
+                  ) : null}
+                </Link>
+              );
+            })}
           </nav>
 
           <div className="flex items-center gap-2">
             <ThemeToggle />
-            <Link prefetch={false}
+            <Link
+              prefetch={false}
               href="/cv/"
+              onClick={() => setOpen(false)}
               className="hidden h-9 items-center border border-line px-4 text-[12px] transition-colors hover:border-ink sm:flex"
             >
               CV
